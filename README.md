@@ -1,5 +1,5 @@
 # Hi, I'm Rosi Moreno
-## Hydrogeology | GIS & Environmental Data Analyst  
+## Hydrogeologist | GIS especialist | Environmental Data Analyst  
 🌍 QGIS | 📊 Power BI | 🐍 Python | 🐼 Pandas | 🔢 Numpy | 🗄️ SQL | 🛰️ Remote Sensing | 📍 GeoPandas
 
 Hydrogeologist specialized in enviromental data analytics, GIS, and spatial data visualization using QGIS, Power BI and Python.
@@ -12,25 +12,25 @@ My work focuses on hydrogeology, climate change assessment, geospatial analysis,
 -
 - 💧 Hydrogeothermal systems resilience under climate change scenarios
 - 🌍 Groundwater systems characterization and hydrogeological conceptual modelling
-- 🧪 Hydrochemical datasets interpretation and thermal water monitoring.
+- 🧪 Hydrochemical interpretation, groundwateer evolution and thermal water monitoring.
 
 🌍 Geospatial Analysis
 -
-- QGIS
-- Spatial Data Analysis
+- GIS workflows and territorial assessment
+- Spatial Data Analysis and geoprocessing
 - Cartography and Thematic Mapping
 
 🌦️ Environmental Data Analysis
 -
-- Climate and Meteorological Data
-- Hydrological Indicators
-- Time Series Analysis
+- Climate and Meteorological Data analysis
+- Hydrological  and water resources assessment
+- Time Series Analysis and enviromental monitoring
 
-📊 Data Analysis & Visualization
+📊 Data Analysis, Visualization & Knowledge Graphs
 -
-- Power BI Dashboard Design & KPI Development
-- Python (Pandas, NumPy, SciPy, Matplotlib, Seaborn)
-- Statistical Analysis
+- Decision-support dashboards and reporting
+- Knowledge Graph modelling
+- Statistical and environmental data analysis
 
 ## Featured Projects
 
