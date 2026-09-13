@@ -43,6 +43,11 @@ Interactive dashboard developed for the ThermEcoWat European Project to support 
 ***Geoenergy Potential:***
 Interactive Power BI dashboard developed within the ThermEcoWat European Project to characterize thermal water resources, assess geothermal potential, and identify opportunities for thermal energy recovery.
 
+### 🕸️ ThermEcoWat Knowledge Graph
+**TiddlyWiki | TiddlyMap | Knowledge Graphs**
+
+Development and customization of a collaborative Knowledge Graph platform used by European project partners to manage multidisciplinary knowledge related to thermal water resources, climate change adaptation, and decision-support processes. Responsibilities included workflow design, graph enrichment tools, interface customization, and technical documentation.
+
 ### 🌍 Climate Change Scenarios for Spain and Caldes de Montbui
 **QGIS | Climate Models | EURO-CORDEX | Environmental Analysis**
 
