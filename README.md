@@ -6,8 +6,6 @@ Hydrogeologist specialized in enviromental data analytics, GIS, and spatial data
 
 My work focuses on hydrogeology, climate change assessment, geospatial analysis, and enviromental data interpretation to support sustainable water resource and territorial management. 
 
-## Current work
-
 🌊 Hydrogeology / Hydrology
 -
 - 💧 Hydrogeothermal systems resilience under climate change scenarios
@@ -34,15 +32,6 @@ My work focuses on hydrogeology, climate change assessment, geospatial analysis,
 
 ## Featured Projects
 
-### ♨️ ThermEcoWat Geothermal Resources Assessment
-**Power BI | DAX | Hydrogeology | Environmental Analytics**
-
-***Geothermal Resources Characterization:***
-Interactive dashboard developed for the ThermEcoWat European Project to support the characterization of thermal water resources and the assessment of climate change impacts on hydrothermal systems.
-
-***Geoenergy Potential:***
-Interactive Power BI dashboard developed within the ThermEcoWat European Project to characterize thermal water resources, assess geothermal potential, and identify opportunities for thermal energy recovery.
-
 ### 🕸️ ThermEcoWat Knowledge Graph
 **TiddlyWiki | TiddlyMap | Knowledge Graphs**
 
@@ -53,8 +42,17 @@ Development and customization of a collaborative Knowledge Graph platform used b
 
 Assessment of future climate change impacts using regional climate models, spatial analysis and environmental data processing. The project evaluates projected changes in precipitation, temperature and evapotranspiration under RCP 4.5 and RCP 8.5 scenarios.
 
+### ♨️ ThermEcoWat Geothermal Resources Assessment
+**Power BI | DAX | Hydrogeology | Environmental Analytics**
+
+***Geothermal Resources Characterization:***
+Interactive dashboard developed for the ThermEcoWat European Project to support the characterization of thermal water resources and the assessment of climate change impacts on hydrothermal systems.
+
+***Geoenergy Potential:***
+Interactive Power BI dashboard developed within the ThermEcoWat European Project to characterize thermal water resources, assess geothermal potential, and identify opportunities for thermal energy recovery.
+
 ### 💧 Hydrogeochemical Analysis & Geothermometers
-**Python | Hydrogeochemistry | Jupyter Notebook**
+**Python | Hydrogeochemistry**
 
 Development of Python tools for hydrochemical data processing, ionic ratio calculations, geothermometer estimation, and hydrogeochemical interpretation of groundwater and thermal water systems.
 
